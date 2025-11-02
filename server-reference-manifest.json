@@ -1,0 +1,17 @@
+{
+  "node": {
+    "402375f97e49e63b8b375398d979fa154619c54d19": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "v+RY15Giv/LuBCnHHSd6AbL3sMp2m9MfLBfkw172ZHQ="
+}
